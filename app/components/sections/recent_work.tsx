@@ -21,7 +21,7 @@ const projects: Project[] = [
     description:
       "Team wiki that coding agents write over MCP and people verify. Real-time collaborative editor with version history, semantic search, and a review queue.",
     image: "/diomedes.gif",
-    links: [{ type: "live", href: "https://diomedes.app" }],
+    links: [],
   },
   {
     title: "Inbox Ghost",
@@ -165,6 +165,7 @@ function ProjectRow({ p, flip }: { p: Project; flip?: boolean }) {
               {p.description}
             </p>
 
+            {p.links.length > 0 && (
             <div className="mt-6 flex items-center justify-center gap-4 sm:justify-start">
               {p.links.map((l) => (
                 <a
@@ -187,6 +188,7 @@ function ProjectRow({ p, flip }: { p: Project; flip?: boolean }) {
                 </a>
               ))}
             </div>
+            )}
           </motion.div>
         </motion.div>
       </div>
@@ -214,11 +216,7 @@ export default function Work() {
             className="
               font-semibold tracking-tight
               text-4xl sm:text-5xl lg:text-6xl
-              bg-[linear-gradient(90deg,#a855f7,#6366f1,#22d3ee,#a855f7)]
-              bg-[length:300%_300%]
-              bg-clip-text text-transparent
-              drop-shadow-[0_0_14px_rgba(168,85,247,0.35)]
-              animate-gradient
+              text-purple-400
             "
           >
             Recent Work
