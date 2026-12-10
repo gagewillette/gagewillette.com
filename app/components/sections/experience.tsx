@@ -71,7 +71,7 @@ function RoleCard({ role, index }: { role: Role; index: number }) {
               <h3 className="text-xl sm:text-2xl font-semibold text-white">
                 {role.title}
               </h3>
-              <div className="text-sm sm:text-base font-medium bg-gradient-to-r from-purple-400 via-indigo-400 to-cyan-400 bg-clip-text text-transparent">
+              <div className="text-sm sm:text-base font-medium text-purple-400">
                 {role.company}
               </div>
             </div>
@@ -134,11 +134,7 @@ export default function Experience() {
           className="
             font-semibold tracking-tight
             text-4xl sm:text-5xl lg:text-6xl
-            bg-[linear-gradient(90deg,#a855f7,#6366f1,#22d3ee,#a855f7)]
-            bg-[length:300%_300%]
-            bg-clip-text text-transparent
-            drop-shadow-[0_0_14px_rgba(168,85,247,0.35)]
-            animate-gradient
+            text-purple-400
           "
         >
           Experience

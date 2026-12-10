@@ -48,9 +48,7 @@ export default function Hero() {
             mt-4
             font-semibold
             text-xl sm:text-2xl lg:text-3xl
-            bg-gradient-to-r from-purple-400 via-indigo-400 to-cyan-400
-            bg-clip-text text-transparent
-            drop-shadow-[0_0_16px_rgba(168,85,247,0.4)]
+            text-purple-400
           "
           >
             <DyanmicAge/> Year Old Software Engineer.

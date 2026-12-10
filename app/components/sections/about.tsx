@@ -206,11 +206,7 @@ export default function About() {
     className="
         text-center font-semibold tracking-tight
         text-4xl sm:text-5xl lg:text-6xl
-        bg-[linear-gradient(90deg,#a855f7,#6366f1,#22d3ee,#a855f7)]
-        bg-[length:300%_300%]
-        bg-clip-text text-transparent
-        drop-shadow-[0_0_14px_rgba(168,85,247,0.35)]
-        animate-gradient
+        text-purple-400
     "
     >
     About
